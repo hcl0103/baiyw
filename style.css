@@ -1,0 +1,124 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  background: #f7f3ea;
+  color: #1d2630;
+  font-family: "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", Arial, sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+.app-heading {
+  position: absolute;
+  top: 14px;
+  right: 24px;
+  left: 24px;
+  z-index: 12;
+  text-align: center;
+  pointer-events: none;
+}
+
+.app-heading h1 {
+  margin: 0 auto;
+  color: #1d2630;
+  font: 900 48px/1.08 "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", Arial, sans-serif;
+  white-space: nowrap;
+}
+
+.app-heading p {
+  margin: 12px 0 0;
+  color: rgba(29, 38, 48, 0.66);
+  font: 700 16px/1.2 "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", Arial, sans-serif;
+}
+
+.worry-input {
+  position: absolute;
+  z-index: 10;
+  box-sizing: border-box;
+  resize: none;
+  border: 1px solid rgba(29, 38, 48, 0.16);
+  border-radius: 8px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 12px 32px rgba(29, 38, 48, 0.12);
+  color: #1d2630;
+  font: 600 17px/1.55 "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", Arial, sans-serif;
+  padding: 16px 18px;
+}
+
+.worry-input::placeholder {
+  color: rgba(29, 38, 48, 0.48);
+}
+
+.worry-input:disabled {
+  color: rgba(29, 38, 48, 0.52);
+  background: rgba(255, 255, 255, 0.68);
+}
+
+.solve-button {
+  position: absolute;
+  z-index: 10;
+  box-sizing: border-box;
+  border: 0;
+  border-radius: 8px;
+  background: #e84f3d;
+  color: #fffaf2;
+  box-shadow: 0 12px 22px rgba(232, 79, 61, 0.25);
+  cursor: pointer;
+  font: 800 17px/1 "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", Arial, sans-serif;
+  transition: transform 140ms ease, box-shadow 140ms ease, background 140ms ease;
+}
+
+.solve-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: #dc3f30;
+  box-shadow: 0 16px 26px rgba(232, 79, 61, 0.28);
+}
+
+.solve-button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.solve-button:disabled {
+  cursor: wait;
+  background: #aeb7bd;
+  box-shadow: none;
+}
+
+@media (max-width: 520px) {
+  .app-heading {
+    top: 12px;
+    right: 18px;
+    left: 18px;
+  }
+
+  .app-heading h1 {
+    max-width: 340px;
+    font-size: 32px;
+    white-space: normal;
+  }
+
+  .app-heading h1 span {
+    display: block;
+  }
+
+  .app-heading p {
+    margin-top: 8px;
+    font-size: 14px;
+  }
+
+  .worry-input {
+    font-size: 15px;
+    padding: 14px 15px;
+  }
+
+  .solve-button {
+    font-size: 15px;
+  }
+}
